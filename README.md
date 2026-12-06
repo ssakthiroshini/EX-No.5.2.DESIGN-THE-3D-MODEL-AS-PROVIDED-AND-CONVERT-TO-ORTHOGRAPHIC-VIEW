@@ -11,31 +11,36 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. First, draw the horizontal reference line and mark the centre point to start the isometric drawing.
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+<img width="275" height="558" alt="Screenshot 2026-10-19 111456" src="https://github.com/user-attachments/assets/6aa76a8e-0e29-4e98-bff3-1a3094fada46" />
 
-### STEP-2:
-Select sketch option and choose create sketch
+2. Using the isometric axes, draw the top surface of the table as a square of 30 × 30 mm.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+3. Complete the parallelogram by connecting the corresponding endpoints to form the tabletop.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+4. From the four edges of the tabletop, draw vertical lines downward to represent the thickness of the tabletop.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+5. Maintain a thickness of 4 mm and connect the bottom edges to complete the tabletop.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+6. At the four corners of the tabletop, draw the four supporting legs. Each leg should have a cross-sectional dimension of 2 × 2 mm.
+
+7. Extrude all four legs vertically downward to a height of 30 mm from the bottom surface of the tabletop.
+
+<img width="206" height="584" alt="Screenshot 2026-11-12 233342" src="https://github.com/user-attachments/assets/65a25d1d-cd1c-48f5-b35a-ed2a0903f31f" />
+
+8. Connect the vertical edges of each leg to form rectangular supporting structures.
+
+9. Finally, darken the visible outlines, erase the unwanted construction lines and mark all the required dimensions.
+
+## SKETCHES
+
+<img width="771" height="753" alt="Screenshot 2026-11-30 153811" src="https://github.com/user-attachments/assets/7ceada33-54b9-495f-8913-a91ffd07c790" />
+
 
 ## OUTPUT
+
+<img width="953" height="734" alt="Screenshot 2026-11-30 172040" src="https://github.com/user-attachments/assets/bcbe6a45-81ca-42b5-ba02-6aca14eface1" />
 
 
 ## RESULT:
